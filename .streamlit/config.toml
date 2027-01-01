@@ -1,0 +1,55 @@
+# Adapted from the installed bi-dashboard theme template.
+# The palette is retinted for the Breast Cancer AI research workspace.
+
+[theme]
+base = "dark"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "13px"
+headingFontSizes = ["30px", "22px", "18px", "16px", "14px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+metricValueFontSize = "1.85rem"
+metricValueFontWeight = 700
+baseRadius = "0.75rem"
+buttonRadius = "0.6rem"
+showWidgetBorder = true
+showSidebarBorder = true
+linkUnderline = false
+paddingTop = "1rem"
+paddingBottom = "3rem"
+
+[theme.dark]
+primaryColor = "#10B981"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#172033"
+codeBackgroundColor = "#111827"
+textColor = "#F8FAFC"
+linkColor = "#38BDF8"
+borderColor = "#26344D"
+codeTextColor = "#CBD5E1"
+greenColor = "#10B981"
+redColor = "#FB7185"
+yellowColor = "#FBBF24"
+orangeColor = "#F59E0B"
+blueColor = "#38BDF8"
+violetColor = "#A78BFA"
+grayColor = "#94A3B8"
+chartCategoricalColors = ["#10B981", "#38BDF8", "#F59E0B", "#FB7185", "#A78BFA", "#FBBF24"]
+chartSequentialColors = ["#0B1120", "#10253A", "#123E50", "#145B5F", "#14836C", "#10B981", "#34D399", "#6EE7B7", "#A7F3D0", "#D1FAE5"]
+dataframeBorderColor = "#26344D"
+dataframeHeaderBackgroundColor = "#111827"
+dataframeHeaderTextColor = "#F8FAFC"
+
+[theme.sidebar]
+backgroundColor = "#0F172A"
+secondaryBackgroundColor = "#111827"
+codeBackgroundColor = "#111827"
+textColor = "#F8FAFC"
+borderColor = "#26344D"
+primaryColor = "#10B981"
+linkColor = "#38BDF8"
+paddingTop = "1rem"
+paddingBottom = "1.5rem"
